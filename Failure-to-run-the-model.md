@@ -2,6 +2,7 @@ We tried to train and test the model, but experienced errors.
 
 ```
 ## Training configuration
+
 # From inside the container,
 # Download ImageNet-trained model
 # in plantvillage
