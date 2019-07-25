@@ -13,12 +13,12 @@ $ /usr/local/bin/aws --version
 
 in Console select instance
 
-In AWS select Ubuntu image
-Choose an instance type
-create a new key pair
-Launch instance
-connect and set the permissions
-connect in the terminal with the ssh -i namekeypair ubuntu@…
+1.In AWS select Ubuntu image
+2.Choose an instance type
+3.create a new key pair
+4.Launch instance
+5.connect and set the permissions
+6.connect in the terminal with the ssh -i namekeypair ubuntu@…
 
 # Deploying Docker
 
