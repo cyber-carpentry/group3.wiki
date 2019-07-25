@@ -20,11 +20,11 @@ in Console select instance
 5.connect and set the permissions
 6.connect in the terminal with the ssh -i namekeypair ubuntu@…
 
-# Deploying Docker
+# Step 3 Deploying Docker
 
-Uninstall old versions: $ sudo apt-get remove docker docker-engine docker.io containerd runc
-Set up Repository : $sudo apt-get update
-Add the docker ceo repo: $ sudo yum-config-manager 
+1. Uninstall old versions: $ sudo apt-get remove docker docker-engine docker.io containerd runc
+2. Set up Repository : $sudo apt-get update
+3. Add the docker ceo repo: $ sudo yum-config-manager 
 –add-repo 
 
 https://download.docker.com/linux/centos/docker-ce.repo
