@@ -45,3 +45,6 @@ sub rsa4096 2017-02-22 [S]
  log out
  log in again
  docker run hello-world
+
+## We look at s3 with the idea to mount the data as volume to docker but S3 is an object store, not a file system. one way is to have S3 trigger a message to SQS when new objects are added to the bucket. Then you can code your application running in the Docker container to poll SQS for new messages, and us the S3 location in the message to copy the object from S3 to local storage (using the appropriate AWS SDK) for processing.
+
